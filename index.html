@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ISO/IEC 27100:2020 - Ciberseguridad</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="bg-canvas"></div>
+    <div class="progress-bar" id="progress"></div>
+
+    <div class="presentation-container">
+        <!-- Slide 1: Portada -->
+        <div class="slide active" id="slide-1">
+            <h1>ISO/IEC TS 27100:2020</h1>
+            <h2>Ciberseguridad: Visión General y Conceptos</h2>
+            <p>Una guía fundamental para comprender el panorama del ciberespacio y sus riesgos.</p>
+            <div class="image-container">
+                <img src="cybersecurity_concept_iso27100_1773707585669.png" alt="Cybersecurity Concept">
+            </div>
+        </div>
+
+        <!-- Slide 2: Introducción -->
+        <div class="slide" id="slide-2">
+            <h2>¿Qué es la ISO 27100?</h2>
+            <p>Es una <span class="highlight">Especificación Técnica (TS)</span> que establece el marco conceptual de la ciberseguridad.</p>
+            <ul>
+                <li>No prescribe controles técnicos específicos.</li>
+                <li>Proporciona un lenguaje común para organizaciones.</li>
+                <li>Define la relación entre ciberseguridad y seguridad de la información.</li>
+            </ul>
+        </div>
+
+        <!-- Slide 3: El Ciberespacio -->
+        <div class="slide" id="slide-3">
+            <h2>El Ciberespacio</h2>
+            <p>La norma define el ciberespacio como un entorno complejo e interconectado.</p>
+            <ul>
+                <li><span class="highlight">Sin fronteras:</span> Los ataques pueden ocurrir desde cualquier lugar.</li>
+                <li><span class="highlight">Asimétrico:</span> Pequeños actores pueden causar grandes daños.</li>
+                <li><span class="highlight">Instantáneo:</span> Propagación de amenazas en milisegundos.</li>
+            </ul>
+            <div class="image-container">
+                <img src="cyberspace_interconnected_network_1773707608799.png" alt="Cyberspace Network">
+            </div>
+        </div>
+
+        <!-- Slide 4: Conceptos Clave -->
+        <div class="slide" id="slide-4">
+            <h2>Pilares de la Ciberseguridad</h2>
+            <p>ISO 27100 clarifica términos esenciales:</p>
+            <ul>
+                <li><span class="highlight">Ciberataque:</span> Intento de comprometer activos en el ciberespacio.</li>
+                <li><span class="highlight">Ciberamenaza:</span> Causa potencial de un incidente no deseado.</li>
+                <li><span class="highlight">Ciberriesgo:</span> Efecto de la incertidumbre sobre los objetivos en el ciberespacio.</li>
+            </ul>
+        </div>
+
+        <!-- Slide 5: Seguridad de la Información vs Ciberseguridad -->
+        <div class="slide" id="slide-5">
+            <h2>Diferencias Cruciales</h2>
+            <p>Aunque relacionadas, tienen alcances distintos:</p>
+            <ul>
+                <li><span class="highlight">Seguridad de la Información:</span> Protege la tríada CID (Confidencialidad, Integridad, Disponibilidad) de la información en general.</li>
+                <li><span class="highlight">Ciberseguridad:</span> Se enfoca específicamente en los riesgos derivados del <span class="highlight">ciberespacio</span> y la interconectividad.</li>
+                <li>ISO 27100 actúa como puente entre ambas.</li>
+            </ul>
+        </div>
+
+        <!-- Slide 6: Integración con SGSI (ISO 27001) -->
+        <div class="slide" id="slide-6">
+            <h2>Integración Estratégica</h2>
+            <p>ISO 27100 apoya la implementación de un SGSI (Sistema de Gestión de Seguridad de la Información):</p>
+            <ul>
+                <li>Ayuda a identificar fuentes de riesgo específicas del ciberespacio.</li>
+                <li>Alinea la terminología con la familia ISO 27000.</li>
+                <li>Facilita la comunicación con stakeholders no técnicos.</li>
+            </ul>
+        </div>
+
+        <!-- Slide 7: Beneficios -->
+        <div class="slide" id="slide-7">
+            <h2>¿Por qué usar ISO 27100?</h2>
+            <ul>
+                <li><span class="highlight">Estandarización:</span> Claridad conceptual en toda la organización.</li>
+                <li><span class="highlight">Eficiencia:</span> Ayuda a seleccionar controles adecuados basados en riesgos reales.</li>
+                <li><span class="highlight">Resiliencia:</span> Mejora la postura de defensa frente a amenazas modernas.</li>
+            </ul>
+        </div>
+
+        <!-- Slide 8: Conclusión -->
+        <div class="slide" id="slide-8">
+            <h2>Conclusión</h2>
+            <p>La norma ISO/IEC TS 27100:2020 es la base necesaria para cualquier estrategia de ciberseguridad robusta.</p>
+            <p>Ofrece la claridad necesaria para navegar un mundo digital cada vez más hostil.</p>
+            <p class="highlight">¡Muchas gracias por su atención!</p>
+        </div>
+    </div>
+
+    <div class="controls">
+        <button id="prevBtn">Anterior</button>
+        <button id="nextBtn">Siguiente</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
